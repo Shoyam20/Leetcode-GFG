@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Shoyam20/Leetcode-GFG/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shoyam20/Leetcode-GFG/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Shoyam20/Leetcode-GFG/tree/master/2104-sum-of-subarray-ranges) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Shoyam20/Leetcode-GFG/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Shoyam20/Leetcode-GFG/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shoyam20/Leetcode-GFG/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0931-minimum-falling-path-sum](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0931-minimum-falling-path-sum) |
 | [1254-number-of-closed-islands](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Shoyam20/Leetcode-GFG/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Shoyam20/Leetcode-GFG/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/Shoyam20/Leetcode-GFG/tree/master/3665-twisted-mirror-path-count) |
@@ -434,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0301-remove-invalid-parentheses](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Shoyam20/Leetcode-GFG/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Indexed Tree
 |  |
