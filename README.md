@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0507-perfect-number) |
 | [0836-rectangle-overlap](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -507,4 +508,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shoyam20/Leetcode-GFG/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
