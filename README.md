@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0231-power-of-two](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1486-xor-operation-in-an-array](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1486-xor-operation-in-an-array) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0191-number-of-1-bits](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0260-single-number-iii) |
+| [0672-bulb-switcher-ii](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shoyam20/Leetcode-GFG/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shoyam20/Leetcode-GFG/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1992-find-all-groups-of-farmland) |
@@ -455,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Shoyam20/Leetcode-GFG/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Shoyam20/Leetcode-GFG/tree/master/1992-find-all-groups-of-farmland) |
